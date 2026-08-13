@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Django / local database
+*.sqlite3
+
+# Environment / secrets
+.env
+.env.*
+
+# NumPy generated keys
+*.npy
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
