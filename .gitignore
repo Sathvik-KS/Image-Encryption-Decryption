@@ -1,25 +1,36 @@
 # Python
 __pycache__/
 *.py[cod]
-
-# Virtual environment
-venv/
+*.so
 .venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
 
-# Django / local database
-*.sqlite3
+# Django
+db.sqlite3
+*.log
+local_settings.py
+media/
+!media/.gitkeep
 
-# Environment / secrets
+# Node
+node_modules/
+dist/
+build/
+
+# Environment
 .env
-.env.*
+.env.local
 
-# NumPy generated keys
-*.npy
+# IDE
+.vscode/
+.idea/
 
-# OS junk
+# OS
 .DS_Store
 Thumbs.db
 
-# Editors
-.vscode/
-.idea/
+# Generated
+*.tsbuildinfo
